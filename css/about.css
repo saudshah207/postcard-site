@@ -12,7 +12,7 @@
 }
 
 .about-grid-item:not(.text-item) {
-  background-image: url(assets/images/postcard-banner-image.jpg);
+  background-image: url(/assets/images/postcard-banner-image.jpg);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
