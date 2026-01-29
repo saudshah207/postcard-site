@@ -335,7 +335,7 @@ can be used alone. */
 
 .text-beside-image .background-image.text-on-background-image {
   color: var(--dominant-white);
-  background-image: url(/assets/images/postcard-banner-image.jpg);
+  background-image: url(../assets/images/postcard-banner-image.jpg);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
