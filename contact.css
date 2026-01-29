@@ -1,0 +1,81 @@
+form input,
+form textarea,
+form select,
+form button {
+  font-family: inherit;
+}
+
+.contact-section {
+  padding: var(--standard-spacing);
+  align-items: stretch;
+}
+
+.contact-section .image-with-content {
+  min-height: 50vh;
+  padding: 1.5rem;
+  border-radius: var(--standard-border-radius);
+  align-items: flex-end;
+
+  background: url(assets/images/postcard-banner-image.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.contact-form-wrapper {
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.contact-section form {
+  width: 100%;
+  gap: var(--standard-spacing);
+}
+
+.contact-section form input,
+.contact-section form textarea,
+.contact-section form select {
+  padding: var(--standard-spacing);
+  border-radius: var(--standard-border-radius);
+  border: 1px solid var(--dominant-black);
+  background-color: rgba(255 255 255);
+  color: var(--dominant-black);
+}
+
+.contact-section form select {
+  padding: var(--standard-spacing) 0.8rem;
+}
+
+.contact-section form input::placeholder,
+.contact-section form textarea::placeholder {
+  color: rgb(23 21 21 / 0.5);
+}
+
+.contact-section form textarea {
+  resize: vertical;
+}
+
+.other-contact-methods-section {
+  padding: var(--standard-spacing);
+}
+
+.other-contact-methods {
+  align-items: center;
+  justify-content: space-around;
+}
+
+.other-contact-methods > .contact-method {
+  padding: 1.5rem 2rem;
+  gap: var(--standard-spacing);
+  flex: 30%;
+}
+
+.other-contact-methods .phone-number {
+  white-space: nowrap;
+}
+
+@media only screen and (max-width: 500px) {
+  .contact-form-wrapper {
+    padding-inline: 0.5rem;
+  }
+}

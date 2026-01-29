@@ -1,0 +1,69 @@
+.about-grid {
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: auto;
+  gap: var(--standard-spacing);
+
+  padding-inline: var(--standard-spacing);
+}
+
+.about-grid-item {
+  min-height: 40vh;
+  border-radius: var(--standard-border-radius);
+}
+
+.about-grid-item:not(.text-item) {
+  background-image: url(assets/images/postcard-banner-image.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.about-grid-item.text-item {
+  background-color: var(--dominant-black);
+  color: var(--dominant-white);
+  padding: 3rem 2rem;
+
+  justify-content: flex-end;
+}
+
+.about-grid-item:last-child {
+  grid-column: span 2;
+}
+
+@media only screen and (max-width: 800px) {
+  .about-grid {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .about-grid-item {
+    min-height: 30vh;
+  }
+
+  .about-grid-item.text-item {
+    padding: 2rem var(--standard-spacing);
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .about-grid {
+    grid-template-columns: 1.5fr 1fr;
+    gap: 0.7rem;
+  }
+
+  .about-grid-item.longer-on-mobile {
+    min-height: 60vh;
+  }
+
+  .about-grid-item:first-child {
+    grid-column: span 2;
+    grid-row: 1/3;
+  }
+
+  .about-grid-item:nth-child(2) {
+    grid-row: 4/6;
+  }
+
+  .about-grid-item:nth-child(3) {
+    grid-row: 4/5;
+  }
+}

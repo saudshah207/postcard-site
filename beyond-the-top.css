@@ -1,0 +1,64 @@
+.pricing-section {
+  padding: 3rem 2rem;
+}
+
+.pricing-section h1.constrained-width,
+.pricing-section p.constrained-width {
+  padding-inline: 0;
+}
+
+.pricing-plans {
+  margin-top: 4rem;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.pricing-plans .plan {
+  --preferred-plan-width: 355px;
+  width: min(100%, max(28%, var(--preferred-plan-width)));
+  padding: var(--standard-spacing) var(--standard-spacing) 1.5rem;
+  border: 1px solid rgba(23 21 21 / 0.5);
+  border-radius: var(--standard-border-radius);
+}
+
+.plan .price {
+  font-family:
+    "Bebas Neue",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: normal;
+  font-size: clamp(2.25rem, 1rem + 2.3vw, 3.5rem);
+}
+
+.plan .feature-list {
+  margin-top: 1.5rem;
+}
+
+.plan .feature {
+  align-items: flex-start;
+  gap: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.plan .feature svg {
+  flex-shrink: 0;
+}
+
+.plan .button {
+  width: 100%;
+}
+
+@media only screen and (max-width: 500px) {
+  .pricing-section {
+    padding-inline: 1rem;
+  }
+}
